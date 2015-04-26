@@ -57,7 +57,7 @@ Your classifier should implement the `classify` and `train` methods. Each time a
 ### 3b. Invent a set of features ###
 Each edge detected image is a black image with a white pixel for each edge. Along with information about whether each pixel is an edge, it is also useful to know the orientation of the edges. This information is derived by looking at the maximum gradient from the edge pixel to any of its neighbors. Thus, each call to `classify` also passes an array of orientation values for each pixel, with the following values:
 
-<img src='http://opennero.googlecode.com/svn/wiki/OpenNERO-pixel-orientation.png' />
+<img src='OpenNERO-pixel-orientation.png' />
 
 For instance, if the maximum change in pixel intensity was from the target pixel to the pixel immediately to its right, the orientation of the target pixel would be 90 degrees. See section 24.2.1 of your textbook for more information on how this process works.
 

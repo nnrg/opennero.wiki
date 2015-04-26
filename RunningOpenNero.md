@@ -38,20 +38,20 @@ The controls can be easily redefined, but in general, the following keys should 
 
 == [MazeMod Maze] ==
 
-[http://opennero.googlecode.com/svn/wiki/OpenNERO-maze.png http://opennero.googlecode.com/svn/wiki/OpenNERO-maze.tiny.png]
+[OpenNERO-maze.png http://opennero.googlecode.com/svn/wiki/OpenNERO-maze.tiny.png]
 
 == [BlocksWorldMod Tower of Hanoi] ==
 
-[http://opennero.googlecode.com/svn/wiki/OpenNERO-blocks.png http://opennero.googlecode.com/svn/wiki/OpenNERO-blocks.tiny.png]
+[OpenNERO-blocks.png http://opennero.googlecode.com/svn/wiki/OpenNERO-blocks.tiny.png]
 
 == [RoombaMod Roomba] ==
 
-[http://opennero.googlecode.com/svn/wiki/OpenNERO-roomba.png http://opennero.googlecode.com/svn/wiki/OpenNERO-roomba.tiny.png]
+[OpenNERO-roomba.png http://opennero.googlecode.com/svn/wiki/OpenNERO-roomba.tiny.png]
 
 
 == [NeroMod NERO] ==
 
-[http://opennero.googlecode.com/svn/wiki/OpenNERO-nero.png http://opennero.googlecode.com/svn/wiki/OpenNERO-nero.tiny.png]
+[OpenNERO-nero.png http://opennero.googlecode.com/svn/wiki/OpenNERO-nero.tiny.png]
 
 '></a>
 

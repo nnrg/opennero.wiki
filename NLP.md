@@ -1,6 +1,6 @@
 ## Introduction ##
 
-<img src='http://opennero.googlecode.com/svn/wiki/OpenNERO-nlp.png' height='300' width='400></img'>
+<img src='OpenNERO-nlp.png' height='300' width='400></img'>
 
 Planning means deciding on a course of action before acting. In this<br>
 demo, three different planning methods (goal-stacking, forward<br>

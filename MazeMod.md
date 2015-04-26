@@ -6,7 +6,7 @@ randomly generated and contains a single shortest path to the goal, no
 loops. Various search and learning agents are implemented in the Maze
 environment, as well as a first-person search setting.
 
-<img src='http://opennero.googlecode.com/svn/wiki/OpenNERO-maze.png' height='300' width='400></img'>
+<img src='OpenNERO-maze.png' height='300' width='400></img'>
 
 <h2>What the display means</h2>
 

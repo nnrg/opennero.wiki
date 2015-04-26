@@ -1,6 +1,6 @@
 # The Vision Environment #
 
-<img src='http://opennero.googlecode.com/svn/wiki/OpenNERO-vision.png' height='300' width='400></img'>
+<img src='OpenNERO-vision.png' height='300' width='400></img'>
 
 To run the demo,<br>
 <br>

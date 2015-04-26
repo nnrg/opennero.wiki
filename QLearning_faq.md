@@ -6,7 +6,7 @@ For the tiling approximator, each state (location) belongs to only one of the 64
 
 State-action value (also referred to as Q(state,action)) is the same as the value of the destination state reached after taking the action. Each state has 4 Q-values, one for each action (Up, Down, Left, Right). However, in deterministic environments (i.e. an environment where the result of taking a given action is always the same), the Q (state, action) value is equal to the value of the destination state (destination state is the state that the agent ends into after taking the action). Look at the figure below
 
-<img src='http://opennero.googlecode.com/svn/wiki/QLearning_example.png' />
+<img src='QLearning_example.png' />
 
 Therefore for tiling approximator,
 
@@ -47,7 +47,7 @@ As described in the figure on the assignment page, you will update the values of
 
 While computing nearest neighbor tiles, you need to take care of certain special cases -
 
-<img src='http://opennero.googlecode.com/svn/wiki/nearest_neighbor_cases.png' />
+<img src='nearest_neighbor_cases.png' />
 
 For example, in the figure on the left  (with walls located at (2,5) and (5,6)), executing the following condition
 

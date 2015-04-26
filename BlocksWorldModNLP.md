@@ -5,7 +5,7 @@ Blocks World is a classical test problem for traditional AI techniques such as s
 Currently the "Towers of Hanoi" problem is implemented in the Blocks
 World, and it is used to demonstrate different planning methods.
 
-<img src='http://opennero.googlecode.com/svn/wiki/OpenNERO-blocks.png' height='300' width='400></img'>
+<img src='OpenNERO-blocks.png' height='300' width='400></img'>
 
 <h2>What the display means</h2>
 

@@ -44,7 +44,7 @@ Nearest-Neighbors Approximator
 
 Once this is completed and verified, implement a nearest-neighbors approximator. This function should interpolate between the values of the three nearest 8x8 locations. Note that each location should only be interpolated if it is reachable– don't interpolate across walls! Below is an example of how the nearest-neighbors approximator should work.
 
-<img src='http://opennero.googlecode.com/svn/wiki/interpolation_example.png' />
+<img src='interpolation_example.png' />
 
 Fig1. Nearest Neighbor Approximator. Value of a given state/location is computed by taking weighted sum of 3 nearest neighbors. Equations for tiling approximator can be derived by considering only one nearest neighbor. Note, since OpenNERO environment is deterministic, Value(Y, Left) = Value(X).
 

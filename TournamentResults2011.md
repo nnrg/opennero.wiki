@@ -65,7 +65,7 @@ The complete listing is available for download as a tab-separated file: [tourney
 
 ### Color Plot of All Matches ###
 
-<img src='http://opennero.googlecode.com/svn/wiki/tourney2011/tourney-run-RR-sorted.png' alt='OpenNERO Round Robin Tournament Results' />
+<img src='tourney2011/tourney-run-RR-sorted.png' alt='OpenNERO Round Robin Tournament Results' />
 
 In this graph, the tournament results are summarized in a color matrix plot. Red colors indicate victory by a team along the Y-axis (teams are sorted in order of total score). Blue colors indicate victory by teams along the X-axis (same order as the Y-axis).
 
@@ -77,15 +77,15 @@ The process is stochastic, so the exact score will change from game to game. Thi
 
 ### Score Difference Distribution ###
 
-<a href='http://opennero.googlecode.com/svn/wiki/tourney2011/tourney-run-RR-scores.png'><img src='http://opennero.googlecode.com/svn/wiki/tourney2011/tourney-run-RR-scores.png' alt='Sorted Team Mean Score Differences' width='300' /></a>
-<a href='http://opennero.googlecode.com/svn/wiki/tourney2011/tourney-dist-scores.png'><img src='http://opennero.googlecode.com/svn/wiki/tourney2011/tourney-dist-scores.png' alt='Distribution of average score difference' width='300' /></a>
+<a href='tourney2011/tourney-run-RR-scores.png'><img src='tourney2011/tourney-run-RR-scores.png' alt='Sorted Team Mean Score Differences' width='300' /></a>
+<a href='tourney2011/tourney-dist-scores.png'><img src='tourney2011/tourney-dist-scores.png' alt='Distribution of average score difference' width='300' /></a>
 
 For each team, the average score advantage is shown along with the standard error across the matches played. The teams are sorted according to the score advantage.
 
 ### Distribution of Number of Wins ###
 
-<a href='http://opennero.googlecode.com/svn/wiki/tourney2011/tourney-run-RR-wins.png'><img src='http://opennero.googlecode.com/svn/wiki/tourney2011/tourney-run-RR-wins.png' alt='Sorted Team Win Counts' width='300' /></a>
-<a href='http://opennero.googlecode.com/svn/wiki/tourney2011/tourney-dist-wins.png'><img src='http://opennero.googlecode.com/svn/wiki/tourney2011/tourney-dist-wins.png' alt='Distribution of number of wins' width='300' /></a>
+<a href='tourney2011/tourney-run-RR-wins.png'><img src='tourney2011/tourney-run-RR-wins.png' alt='Sorted Team Win Counts' width='300' /></a>
+<a href='tourney2011/tourney-dist-wins.png'><img src='tourney2011/tourney-dist-wins.png' alt='Distribution of number of wins' width='300' /></a>
 
 For each team, the total number of wins is shown. The teams are sorted according to the total number of wins.
 

@@ -10,7 +10,7 @@ In MazeMod, the user can select the First Person button to try to solve the maze
 
 To control the agent, use A,W,S,D keys or the arrow keys on the keyboard.
 
-<a href='http://opennero.googlecode.com/svn/wiki/OpenNERO-maze-fp.png'><img width='400' alt='' height='300' src='http://opennero.googlecode.com/svn/wiki/OpenNERO-maze-fp.png' /></a>
+<a href='OpenNERO-maze-fp.png'><img width='400' alt='' height='300' src='http://opennero.googlecode.com/svn/wiki/OpenNERO-maze-fp.png' /></a>
 
 Even though the picture is in some ways more complicated (and more informative) than the ray sensors used by the learning agents, it is pretty easy to see that solving the maze in this way is not as easy as it would be looking down on it. The player has to keep in mind a map (which they don't have to start with!) and where on this map they are. This is also called _Simultaneous Localization And Mapping_ problem, or _SLAM_. It can get pretty tricky.
 

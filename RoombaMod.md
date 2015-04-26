@@ -2,7 +2,7 @@
 
 The Roomba environment is a virtual computer lab with crumbs distributed on the floor. The agents collect the crumbs and receive reward for doing so.
 
-<img src='http://opennero.googlecode.com/svn/wiki/OpenNERO-roomba.png' height='300' width='400></img'>
+<img src='OpenNERO-roomba.png' height='300' width='400></img'>
 
 <h2>Controls</h2>
 

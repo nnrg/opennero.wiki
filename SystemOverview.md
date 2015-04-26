@@ -12,11 +12,11 @@ actions. Agents in OpenNERO extend the class `AgentBrain`.
 Environments extend the `Environment` class. Both agents and
 environments can be written in Python or in C++.
 
-<img src='http://opennero.googlecode.com/svn/wiki/agent-environment-loop.png' height='300' width='400></img'>
+<img src='agent-environment-loop.png' height='300' width='400></img'>
 
 <h2>Agent-Environment interaction diagram</h2>
 
-<img src='http://opennero.googlecode.com/svn/wiki/agent-environment-sequence.png' height='864' width='553></img'>
+<img src='agent-environment-sequence.png' height='864' width='553></img'>
 
 <h2>Agent-Environment interface classes</h2>
 
