@@ -83,7 +83,7 @@ def ModMain():
 
 If by the end of this you have something that looks like this:
 
-<a href='AddingStuffExerciseFiles/Cube.png'><img src='http://opennero.googlecode.com/svn/wiki/AddingStuffExerciseFiles/Cube.png' height='300' width='400'></img></a>
+<a href='AddingStuffExerciseFiles/Cube.png'><img src='AddingStuffExerciseFiles/Cube.png' height='300' width='400'></img></a>
 
 Then you were successful, and you are looking at (one side of) a cube.
 
@@ -138,7 +138,7 @@ Add the terrain to your Mod with the following line of code to `main.py`:
 
 Now you should get the following, with the cube at the center of the terrain (the bottom half of the cube is below the terrain):
 
-<a href='AddingStuffExerciseFiles/Terrain.png'><img src='http://opennero.googlecode.com/svn/wiki/AddingStuffExerciseFiles/Terrain.png' height='300' width='400'></img></a>
+<a href='AddingStuffExerciseFiles/Terrain.png'><img src='AddingStuffExerciseFiles/Terrain.png' height='300' width='400'></img></a>
 
 Zoom out to see the edges of the terrain.  The next task is to add bounding walls to the four edges of the terrain.  Create `TESTMOD/data/wall/BrickWall.xml` with the following XML template for the wall:
 ```
@@ -165,7 +165,7 @@ rotates the wall 90 degrees about the Z-axis, scales it 2 times the original siz
 
 In this manner, add four walls enclosing the terrain on all four sides:
 
-<a href='AddingStuffExerciseFiles/Walls.png'><img src='http://opennero.googlecode.com/svn/wiki/AddingStuffExerciseFiles/Walls.png' height='300' width='400'></img></a>
+<a href='AddingStuffExerciseFiles/Walls.png'><img src='AddingStuffExerciseFiles/Walls.png' height='300' width='400'></img></a>
 
 ## Adding an environment ##
 
@@ -229,4 +229,4 @@ and add the following code to the `ModMain()` function
 
 This will give you an agent that you can control using the arrow keys:
 
-<a href='AddingStuffExerciseFiles/Agent.png'><img src='http://opennero.googlecode.com/svn/wiki/AddingStuffExerciseFiles/Agent.png' height='300' width='400'></img></a>
+<a href='AddingStuffExerciseFiles/Agent.png'><img src='AddingStuffExerciseFiles/Agent.png' height='300' width='400'></img></a>
