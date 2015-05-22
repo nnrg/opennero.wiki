@@ -59,19 +59,19 @@ ones can be built, by us, but also by the community at large. If you have questi
     * [Headless Mode](RunningOpenNeroHeadless)
   * [System Overview](SystemOverview)
   * [Exercises](OpenNeroExercises)
-    * [AddingStuffExercise]
-    * [CreateRoombaAgentExercise]
-    * [MazeGeneratorExercise]
-    * [MazeSolverExercise]
-    * [HeuristicSearchExercise]
-    * [PlanningExercise]
-    * [NLPExercise](NLPExercise)
-    * [QLearningExercise](QLearningExercise)
-    * [MazeLearnerExercise]
-    * [AdvancedMazeExercise]
-    * [NeroTournamentExercise]
-      * [TournamentResults2011]
-    * [ObjectRecognitionExercise]
+    * [Adding Stuff](AddingStuffExercise)
+    * [Create Roomba Agent](CreateRoombaAgentExercise)
+    * [Maze Generator](MazeGeneratorExercise)
+    * [Maze Solver](MazeSolverExercise)
+    * [Heuristic Search](HeuristicSearchExercise)
+    * [Planning](PlanningExercise)
+    * [NLP](NLPExercise)
+    * [QLearning](QLearningExercise)
+    * [Maze Learner](MazeLearnerExercise)
+    * [Advanced Maze](AdvancedMazeExercise)
+    * [Nero Tournament](NeroTournamentExercise)
+      * [Sample Tournament Results](TournamentResults2011)
+    * [Object Recognition](ObjectRecognitionExercise)
 
 ## Contributors ##
 
