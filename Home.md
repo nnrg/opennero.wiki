@@ -56,22 +56,25 @@ ones can be built, by us, but also by the community at large. If you have questi
     * Vision
       * [The Vision Environment](VisionMod)
       * [Vision: Edge Detection](EdgeDetection)
-    * [Headless Mode](RunningOpenNeroHeadless)
-  * [System Overview](SystemOverview)
   * [Exercises](OpenNeroExercises)
-    * [Adding Stuff](AddingStuffExercise)
-    * [Create Roomba Agent](CreateRoombaAgentExercise)
-    * [Maze Generator](MazeGeneratorExercise)
-    * [Maze Solver](MazeSolverExercise)
-    * [Heuristic Search](HeuristicSearchExercise)
-    * [Planning](PlanningExercise)
-    * [NLP](NLPExercise)
-    * [QLearning](QLearningExercise)
-    * [Maze Learner](MazeLearnerExercise)
-    * [Advanced Maze](AdvancedMazeExercise)
-    * [Nero Tournament](NeroTournamentExercise)
-      * [Sample Tournament Results](TournamentResults2011)
-    * [Object Recognition](ObjectRecognitionExercise)
+    * OpenNero Setup
+      * [Adding Stuff](AddingStuffExercise)
+      * [Maze Generator](MazeGeneratorExercise)
+    * AI Exercises
+      * [Create Roomba Agent](CreateRoombaAgentExercise)
+      * [Maze Solver](MazeSolverExercise)
+      * [Heuristic Search](HeuristicSearchExercise)
+      * [Planning](PlanningExercise)
+      * [NLP](NLPExercise)
+      * [QLearning](QLearningExercise)
+      * [Maze Learner](MazeLearnerExercise)
+      * [Advanced Maze](AdvancedMazeExercise)
+      * [Nero Tournament](NeroTournamentExercise)
+        * [Sample Tournament Results](TournamentResults2011)
+      * [Object Recognition](ObjectRecognitionExercise)
+  * System Documentation
+    * [Headless Mode](RunningOpenNeroHeadless)
+    * [System Overview](SystemOverview)
 
 ## Contributors ##
 
