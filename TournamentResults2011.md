@@ -1,4 +1,4 @@
-# OpenNERO Tournament 2011 Results #
+# Sample OpenNERO Tournament Results #
 
 ## Introduction ##
 
