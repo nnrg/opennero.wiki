@@ -1,5 +1,4 @@
-![OpenNERO Maze Environement](https://raw.githubusercontent.com/wiki/nnrg/opennero/OpenNERO-maze.tiny.png) ![OpenNERO blocks Environement](https://raw.githubusercontent.com/wiki/nnrg/opennero/OpenNERO-blocks.tiny.png)
-
+![OpenNERO Maze Environement](https://raw.githubusercontent.com/wiki/nnrg/opennero/OpenNERO-maze.tiny.png) ![OpenNERO blocks Environement](https://raw.githubusercontent.com/wiki/nnrg/opennero/OpenNERO-blocks.tiny.png)   
 ![OpenNERO Roomba Environement](https://raw.githubusercontent.com/wiki/nnrg/opennero/OpenNERO-roomba.tiny.png) ![OpenNERO NERO Environement](https://raw.githubusercontent.com/wiki/nnrg/opennero/OpenNERO-nero.tiny.png)
 
 # OpenNERO #
