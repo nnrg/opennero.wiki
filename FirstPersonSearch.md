@@ -10,8 +10,6 @@ You can try new mazes by pressing the "Generate New Maze" button.
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=ZktDYB94vFo' target='_blank'><img src='http://img.youtube.com/vi/ZktDYB94vFo/0.jpg' width='425' height=344 /></a>
 
-<iframe width="420" height="315" src="https://www.youtube.com/embed/ZktDYB94vFo" frameborder="0" allowfullscreen></iframe>
-
 Before exploring the different search methods, you may want to try to
 solve the maze yourself, by pressing the "First Person" button. You
 can move in the maze using the keyboard controls:
