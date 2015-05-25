@@ -43,10 +43,10 @@ ones can be built, by us, but also by the community at large. If you have questi
       * [Tower of Hanoi Environment](BlocksWorldMod)
       * [Symbolic Planning](SymbolicPlanning)
     * Natural Language Processing
-      * [Tower of Hanoi Environment](BlocksWorldModNLP)
+      * [Tower of Hanoi Environment](BlocksWorldMod)
       * [Natural Language Processing](NLP)
     * Reinforcement Learning
-      * [The Maze Environment](MazeModQ)
+      * [The Maze Environment](MazeMod)
       * [Q-learning](QLearning)
     * Evolutionary Computation
       * [The Roomba Environment](RoombaMod)
