@@ -46,7 +46,7 @@ ones can be built, by us, but also by the community at large. If you have questi
       * [Tower of Hanoi Environment](BlocksWorldMod)
       * [Natural Language Processing](NLP)
     * Reinforcement Learning
-      * [The Maze Environment](MazeMod)
+      * [The Maze Environment](MazeModQ)
       * [Q-learning](QLearning)
     * Evolutionary Computation
       * [The Roomba Environment](RoombaMod)
