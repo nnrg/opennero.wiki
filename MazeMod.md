@@ -10,11 +10,18 @@ environment, as well as a first-person search setting.
 
 <h2>What the display means</h2>
 
+<h3>Search experiments</h3>
+
 <ul><li>Red cube - goal position (opposite of the starting position)<br>
 </li><li>Yellow marker - next location the agent is going to<br>
 </li><li>Blue marker - past locations the agent has already expanded, i.e. whose successors have already been generated<br>
 </li><li>Green markers - generated (but not yet expanded) locations the agent may return to<br>
 </li><li>White markers - found path</li></ul>
+
+<h3>Reinforcement learning experiments</h3>
+
+<ul><li>Yellow/Green cube - location of a (discrete) state.  Green cubes represent states which have a non-zero Q-value.  When a yellow cube turns green, it means the agent knows of a path from that location to the goal.<br>
+</li><li>Blue cube - Q-value of the action in that state (direction from the yellow cube identifies the direction of the action (NSWE), and distance from the yellow cube corresponds to the actual Q-value: the further the blue cube is, the higher the corresponding Q-value</li></ul>
 
 <h2>Controls</h2>
 
@@ -37,6 +44,8 @@ The controls can be easily redefined, but in general, the following keys should 
 
 <h2>User Interface</h2>
 
+<h3>Search experiments</h3>
+
 The pull-down menu lists the different types of agents available for the Maze:<br>
 <ul><li><b>Depth First Search</b> - starts the depth first search agent<br>
 </li><li><b>Breadth First Search</b> - starts the breadth first search agent<br>
@@ -45,6 +54,12 @@ The pull-down menu lists the different types of agents available for the Maze:<b
 </li><li>Teleporting <code>A*</code> Search - the agent can search for solutions faster by teleporting to the next open node instead of having to backtrack<br>
 </li><li>Front <code>A*</code> Search - the agent now has the ability to produce several new agents when faced with different alternatives. These agents are marking the front of the search.<br>
 </li></ul></li><li><b>First Person Control - use the arrow keys to try to solve the maze yourself!</li></ul></b>
+
+<h3>Reinforcement learning experiments</h3>
+
+<ul><li><b>Q-Learning, coarse and fine</b> - the agent learns from reinforcement signal using the off-policy learning algorithm (tabular, no function approximation; the coarse version is based on a 8x8 and the fine version on a 64x64 location table).<br>
+</li><li><b>First Person Control, coarse and fine</b> - use the arrow keys to try to solve the maze yourself! The coarse version corresponds to the search agents and the coarse Q-learning agent, and the fine version corresponds to the fine Q-learning agent.</li></ul>
+
 
 The control panel includes additional controls:<br>
 <ul><li><b>The Exploit/Explore Slider</b> - this is applicable only to the learning methods such as Sarsa and Q-Learning. Because these methods start out knowing nothing about the best actions and learn from experience, they face an <i>exploration-exploitation trade-off</i> during learning, where they have to decide how much of the time to do the best thing they know how to do (exploit) and how much of the time to try to seek new experience (explore). The exploit/explore slider lets you make this decision for them - side it to the right to encourage exploration and slide it to the left to see what the best learned policy so far looks like. The slider will appear as soon as you start running Q-learning.<br>
