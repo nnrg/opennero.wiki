@@ -44,9 +44,10 @@ The controls can be easily redefined, but in general, the following keys should 
 
 <h2>User Interface</h2>
 
+The pull-down menu lists the different types of agents available for the Maze:<br>
+
 <h3>Search experiments</h3>
 
-The pull-down menu lists the different types of agents available for the Maze:<br>
 <ul><li><b>Depth First Search</b> - starts the depth first search agent<br>
 </li><li><b>Breadth First Search</b> - starts the breadth first search agent<br>
 </li><li><b><code>A*</code> search</b> with three different types of visualizations<br>
@@ -60,6 +61,7 @@ The pull-down menu lists the different types of agents available for the Maze:<b
 <ul><li><b>Q-Learning, coarse and fine</b> - the agent learns from reinforcement signal using the off-policy learning algorithm (tabular, no function approximation; the coarse version is based on a 8x8 and the fine version on a 64x64 location table).<br>
 </li><li><b>First Person Control, coarse and fine</b> - use the arrow keys to try to solve the maze yourself! The coarse version corresponds to the search agents and the coarse Q-learning agent, and the fine version corresponds to the fine Q-learning agent.</li></ul>
 
+<h3>Additional Controls</h3>
 
 The control panel includes additional controls:<br>
 <ul><li><b>The Exploit/Explore Slider</b> - this is applicable only to the learning methods such as Sarsa and Q-Learning. Because these methods start out knowing nothing about the best actions and learn from experience, they face an <i>exploration-exploitation trade-off</i> during learning, where they have to decide how much of the time to do the best thing they know how to do (exploit) and how much of the time to try to seek new experience (explore). The exploit/explore slider lets you make this decision for them - side it to the right to encourage exploration and slide it to the left to see what the best learned policy so far looks like. The slider will appear as soon as you start running Q-learning.<br>
