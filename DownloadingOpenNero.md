@@ -2,7 +2,7 @@
 
 ## Download a Binary ##
 
-  * 64-bit Binary: [OpenNERO from 2/9/2015 compiled on Ubuntu 14.04.1 LTS for Intel x86\_64](http://www.cs.utexas.edu/~reza/opennero/OpenNERO-2015-02-09-x86_64.tar.gz)
+  * 64-bit Binary: [OpenNERO from 5/28/2015 compiled on Ubuntu 14.04.1 LTS for Intel x86\_64](https://github.com/nnrg/opennero/releases/download/2015-05-28/OpenNERO-2015-05-28.zip)
 
 ## Install Required Packages ##
 
