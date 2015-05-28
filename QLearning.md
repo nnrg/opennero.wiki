@@ -4,8 +4,6 @@
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=TeAli4ZWGeQ' target='_blank'><img src='http://img.youtube.com/vi/TeAli4ZWGeQ/0.jpg' width='425' height=344 /></a>
 
-Note that this video is recorded using an earlier version of OpenNERO.  The current implementation uses a slightly different form of visualization.
-
 ## Running the Demo ##
 
 To run the demo,
