@@ -60,9 +60,9 @@ ones can be built, by us, but also by the community at large. If you have questi
   * [Exercises](OpenNeroExercises)
     * OpenNero Setup
       * [Adding Stuff](AddingStuffExercise)
+      * [Create Roomba Agent](CreateRoombaAgentExercise)
       * [Maze Generator](MazeGeneratorExercise)
       * [Maze Solver](MazeSolverExercise)
-      * [Create Roomba Agent](CreateRoombaAgentExercise)
     * AI Exercises
       * [Heuristic Search](HeuristicSearchExercise)
       * [Planning](PlanningExercise)
