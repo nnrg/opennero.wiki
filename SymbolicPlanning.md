@@ -134,7 +134,7 @@ scale up to large numbers of disks (upto 5 are shown in this demo).
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=THaH9kBve2c' target='_blank'><img src='http://img.youtube.com/vi/THaH9kBve2c/0.jpg' width='425' height=344 /></a>
 
-<a href='Hidden comment: 
+<!--
 ==Source Code==
 
 The source code for the planning methods is in [http://code.google.com/p/opennero/source/browse/branches/towers3/mods/BlocksTower/agent.py agent.py]. The goal-stack planner is implemented in the TowerAgent3 class, state-space search in the TowerAgent2 class, and problem reduction planner in the TowerAgent class. See SystemOverview for a general description of how agents work.
@@ -143,7 +143,7 @@ The planning methods can also be run manually. To run the problem reduction algo
 
 The planning problem is defined formally for both the goal reduction and the state space search technique. The goal reduction implementation uses specially formatted text files such as [http://code.google.com/p/opennero/source/browse/branches/towers3/mods/BlocksTower/towers2_strips.txt towers2_strips.txt]. The state space search uses Python objects and functions to define the planning problem (see for example [http://code.google.com/p/opennero/source/browse/branches/towers3/mods/BlocksTower/towers3.py towers3.py]).
 
-'></a>
+-->
 
 ## Next Steps ##
 
