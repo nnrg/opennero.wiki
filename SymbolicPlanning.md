@@ -9,6 +9,8 @@ executes the completed plan in the environment.  Watch the videos
 below to see how the planning demo works, or run OpenNERO yourself to
 try it out interactively.
 
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=mSn94XNx-rE' target='_blank'><img src='http://img.youtube.com/vi/mSn94XNx-rE/0.jpg' width='425' height=344 /></a>
+
 ## Running the Demo ##
 
 To run the demo, first:
