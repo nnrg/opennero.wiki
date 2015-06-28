@@ -132,7 +132,7 @@ which results in a more effective and scalable planning process. The
 plan is found with minimal backtracking, the plans are optimal, and
 scale up to large numbers of disks (upto 5 are shown in this demo).
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=pUlODbPJfoQ' target='_blank'><img src='http://img.youtube.com/vi/pUlODbPJfoQ/0.jpg' width='425' height=344 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=2vr7uC-Kwf8' target='_blank'><img src='http://img.youtube.com/vi/2vr7uC-Kwf8/0.jpg' width='425' height=344 /></a>
 
 <!--
 ==Source Code==
