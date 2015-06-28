@@ -98,7 +98,7 @@ possible plans and gives up.
 
 This approach allows solving the 2-disk task, but it fails on three or more disks (it gets into an infinite loop; see "Next Steps"). One way to solve it is to consider all potential plans systematically, as is done in state-space search.
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=wQ_GVEl0QZk' target='_blank'><img src='http://img.youtube.com/vi/wQ_GVEl0QZk/0.jpg' width='425' height=344 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=mkmmORlbuo0' target='_blank'><img src='http://img.youtube.com/vi/mkmmORlbuo0/0.jpg' width='425' height=344 /></a>
 
 
 ## State-Space Search ##
@@ -118,7 +118,7 @@ is a very inefficient method. Also, since it stops as soon as the goal
 is achieved, it may come up with a plan with extra actions. The
 problem reduction search is more effective in this case.
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=fIhBxcaJQt0' target='_blank'><img src='http://img.youtube.com/vi/fIhBxcaJQt0/0.jpg' width='425' height=344 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=OPu5emWQt7E' target='_blank'><img src='http://img.youtube.com/vi/OPu5emWQt7E/0.jpg' width='425' height=344 /></a>
 
 
 
