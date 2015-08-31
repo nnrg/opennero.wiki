@@ -1,17 +1,35 @@
-**Note:** If you manage to compile OpenNERO for OS X, please let us know so we can share it with other users.
+**Note:** The following instructions for compiling OpenNERO have been tested on OS X 10.10.x (Yosemite). 
 
 **Note:** Feel free to share your experience with building OpenNERO in the comments section.
 
 # Mac OS X #
 
-  * Get a copy of [OpenNERO source code](https://code.google.com/p/opennero/source/checkout)
-  * Download and install [cmake](http://www.cmake.org/cmake/resources/software.html)
-  * Install [Xcode](http://developer.apple.com/tools/xcode/) (optional install on the Mac OS X DVD)
-  * Install [wxPython](http://www.wxpython.org/download.php)
-  * Install a Java Runtime Environment (JRE)
-  * Build and install [Boost Libraries](http://www.boost.org/doc/libs/release/more/getting_started/unix-variants.html)
-## Steps to build ##
-  1. (recommended) create a new directory for your build
-  1. in your build directory, run `cmake -G Xcode /path/to/opennero/checkout`
-  1. open the resulting OpenNERO.xcodeproja Xcode project file
-  1. Build OpenNERO using Xcode
+## Clone Repository ##
+`git clone https://github.com/nnrg/opennero.git`
+
+## Dependencies ##
+If you use [Homebrew](http://brew.sh/), you can install dependencies with the following formulae
+  * boost-python
+  * cmake
+  * maven
+
+Otherwise you can download and install them manually
+  * [Boost Libraries](http://www.boost.org/doc/libs/release/more/getting_started/unix-variants.html)
+  * [CMake](http://www.cmake.org/download/)
+  * [Maven](https://maven.apache.org/download.cgi)
+
+## Compile ##
+```sh
+# from /path/to/opennero/repo
+mkdir build
+cd build
+cmake ..
+make
+```
+
+## Run ##
+```sh
+# from /path/to/build
+cd dist
+./OpenNERO
+```
