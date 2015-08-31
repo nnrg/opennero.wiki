@@ -30,7 +30,4 @@ make
 ```
 
 ## Run ##
-```sh
-# from /path/to/opennero/repo
-open build/dist/OpenNERO.app
-```
+An OSX Application bundle will be created at `/path/to/opennero/repo/build/dist/OpenNERO.app`. This application bundle can be run as is or copied to your `/Applications/` directory
