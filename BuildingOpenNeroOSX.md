@@ -31,7 +31,6 @@ make
 
 ## Run ##
 ```sh
-# from /path/to/build
-cd dist
-./OpenNERO
+# from /path/to/opennero/repo
+open build/dist/OpenNERO.app
 ```
