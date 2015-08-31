@@ -1,12 +1,19 @@
-**Note:** This binary is outdated.  Please use the [Linux version](DownloadingOpenNero).  If you manage to compile OpenNERO for OS X, please let us know so we can share it with other users.
+**Note:** This binary has been tested on Mac OS X 10.0.3 (Yosemite), although it may work with earlier versions
 
 # Mac OS X #
 
 ## Download a Binary ##
 
-  * [OpenNERO from 2013-11-17 compiled for Mac OS X 10.6 or higher (i386)](https://code.google.com/p/opennero/downloads/detail?name=OpenNERO-2013-11-17-MacOSX.dmg)
+  * [OpenNERO from 2015-8-39 compiled for Mac OS X 10.6 or higher (i386)](https://github.com/nnrg/opennero/releases/download/release-2015-08-30/OpenNERO.app.zip)
 
 ## Install Required Software ##
+
+Installation of required software can be simplified by [Homebrew](http://brew.sh/) with the following formulae
+
+```
+wxpython
+boost-python
+```
 
 Python is usually already installed on Mac OS X. To check if you have a suitable version of Python and wxPython installed, start Terminal, and type in `python`.
 
