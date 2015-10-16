@@ -2,7 +2,7 @@
 
 [Q-learning](http://webdocs.cs.ualberta.ca/~sutton/book/ebook/node65.html) (section 21.2.3 of [AIMA](http://aima.cs.berkeley.edu/)) is a type of temporal difference Reinforcement Learning that uses a _value function_ to pick the best action. In this demo, a Q-Learning agent leans to navigate the maze from experience: It learns how likely each possible move (north, south, west, east) at each location of the maze is to lead to the goal. The video below shows how it works; you can also run OpenNERO yourself to test it interactively.
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=TeAli4ZWGeQ' target='_blank'><img src='http://img.youtube.com/vi/TeAli4ZWGeQ/0.jpg' width='425' height=344 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=TeAli4ZWGeQ' target='_blank'><img src='http://img.youtube.com/vi/TeAli4ZWGeQ/0.jpg' width='425' height=344 /><br>Click to play video.</a>
 
 ## Running the Demo ##
 
