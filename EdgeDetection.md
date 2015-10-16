@@ -5,7 +5,7 @@ The first step in many vision systems is to detect the edges in the image  (see 
 The video below shows how it works; you can also run OpenNERO yourself
 to test it interactively.
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=PlrKywV5ep8' target='_blank'><img src='http://img.youtube.com/vi/PlrKywV5ep8/0.jpg' width='425' height=344 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=PlrKywV5ep8' target='_blank'><img src='http://img.youtube.com/vi/PlrKywV5ep8/0.jpg' width='425' height=344 /><br>Click to play video.</a>
 
 ## Four-Panel Window Results ##
 
