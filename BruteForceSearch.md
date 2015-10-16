@@ -26,7 +26,9 @@ The details of each method are described below.
   * When the agent runs into a dead-end, it has to retrace its steps to get to the next branch
   * When the agent reaches to goal, it displays the path to it with white square markers
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=3EG2OmjZ4wg' target='_blank'><img src='http://img.youtube.com/vi/3EG2OmjZ4wg/0.jpg' width='425' height=344 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=3EG2OmjZ4wg' target='_blank'><img src='http://img.youtube.com/vi/3EG2OmjZ4wg/0.jpg' width='425' height=344 />
+<br>
+Click to play video.</a>
 
 ## Breadth First Search ##
 
@@ -39,7 +41,9 @@ The details of each method are described below.
   * Since there is a lot more retracing the agent would need to do for a Breadth First exploration, we allow it to "Teleport" from its current position to the yellow square.
   * When the agent reaches to goal, it displays the path to it with white square markers
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=SzAj7s4P2zo' target='_blank'><img src='http://img.youtube.com/vi/SzAj7s4P2zo/0.jpg' width='425' height=344 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=SzAj7s4P2zo' target='_blank'><img src='http://img.youtube.com/vi/SzAj7s4P2zo/0.jpg' width='425' height=344 />
+<br>
+Click to play video.</a>
 
 ## Source Code ##
 
