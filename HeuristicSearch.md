@@ -2,9 +2,9 @@
 
 Often, we know something about which general direction to search a graph. Such an intuition is called a _heuristic_, and a search algorithm can find the shortest path faster than it can in the case of [brute force search](BruteForceSearch).
 
-The most prominent heuristic search method is the [`A\*` Search Algorithm](http://en.wikipedia.org/wiki/A*_search_algorithm) (see section 3.5.2 of [AIMA](http://aima.cs.berkeley.edu/contents.html)). `A*` is a way to sift through a graph or a tree in order to find the shortest path through the goal. When given an appropriate _heuristic_ the algorithm will try to expand the most promising branches of the graph first. It is routinely used for pathfinding in games, and has many extensions and modifications for dealing with various applications.
+The most prominent heuristic search method is the [`A*` Search Algorithm](http://en.wikipedia.org/wiki/A*_search_algorithm) (see section 3.5.2 of [AIMA](http://aima.cs.berkeley.edu/contents.html)). `A*` is a way to sift through a graph or a tree in order to find the shortest path through the goal. When given an appropriate _heuristic_ the algorithm will try to expand the most promising branches of the graph first. It is routinely used for pathfinding in games, and has many extensions and modifications for dealing with various applications.
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=FlLHmXlqwAU' target='_blank'><img src='http://img.youtube.com/vi/FlLHmXlqwAU/0.jpg' width='425' height=344 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=FlLHmXlqwAU' target='_blank'><img src='http://img.youtube.com/vi/FlLHmXlqwAU/0.jpg' width='425' height=344 /><br>Click to play video.</a>
 
 ## Running the Demo ##
 
