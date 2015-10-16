@@ -54,7 +54,7 @@ See SystemOverview for general information on how OpenNERO agents work.
 
 The world of search doesn't end here! For example, for `A*`, there are a many variants that have been adapted to particular types of search problems. Among some of the most interesting are:
 
-  * [`D\*`](http://en.wikipedia.org/wiki/D*) for cases when the cost function can change while the agent is searching for a route (this search strategy is the basis for prototype systems tested on Mars rovers Opportunity and Spirit and the navigation system of the winning entry in the DARPA Urban Challenge).
-  * [`IDA\*`](http://en.wikipedia.org/wiki/IDA*) - iterative deepening `A*` - for large graphs where memory is a limiting factor
+  * [`D*`](http://en.wikipedia.org/wiki/D*) for cases when the cost function can change while the agent is searching for a route (this search strategy is the basis for prototype systems tested on Mars rovers Opportunity and Spirit and the navigation system of the winning entry in the DARPA Urban Challenge).
+  * [`IDA*`](http://en.wikipedia.org/wiki/IDA*) - iterative deepening `A*` - for large graphs where memory is a limiting factor
 
 We encourage you to implement one of these other variants as a programming assignment.
