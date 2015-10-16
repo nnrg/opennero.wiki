@@ -18,7 +18,7 @@ and then the battle mode itself.  Ways of extending the learning
 methods and handcoding the teams, as well as differences from the
 original NERO are described in the end. To get a quick introduction to NERO, watch the video below.
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=1RRGGIFOU04' target='_blank'><img src='http://img.youtube.com/vi/1RRGGIFOU04/0.jpg' width='425' height=344 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=1RRGGIFOU04' target='_blank'><img src='http://img.youtube.com/vi/1RRGGIFOU04/0.jpg' width='425' height=344 /><br>Click to play video.</a>
 
 ## NERO Training ##
 
