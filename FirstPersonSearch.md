@@ -8,7 +8,7 @@ You can try new mazes by pressing the "Generate New Maze" button.
 
 ## First-Person Search ##
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=ZktDYB94vFo' target='_blank'><img src='http://img.youtube.com/vi/ZktDYB94vFo/0.jpg' width='425' height=344 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=ZktDYB94vFo' target='_blank'><img src='http://img.youtube.com/vi/ZktDYB94vFo/0.jpg' width='425' height=344 /><br>Click to play video.</a>
 
 Before exploring the different search methods, you may want to try to
 solve the maze yourself, by pressing the "First Person" button. You
