@@ -4,6 +4,7 @@ The Roomba environment is a virtual computer lab with crumbs distributed on the 
 
 <img src='OpenNERO-roomba.png' height='300' width='400></img'>
 
+Essentially, Roomba environment was a decentralized homogeneous neuroevolution-based multi-agent system. It is a multi-agent system because multiple agents need to cooperate to collect pellet on the floor. Every agent is required to make decision in terms of the outcome of its inherent neural network, upgraded by neuro-evolution techniques. It is “decentralized” because no extra central commander to schedule the moving plan of each individual agents and no agent possesses the authority to supervise other agents. It is “homogeneous” because every agent employs the same built-in settings.
 <h2>Controls</h2>
 
 <ul><li><b>Esc</b> - exit the Maze and return to the Hub<br>
