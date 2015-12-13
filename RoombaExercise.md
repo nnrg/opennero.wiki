@@ -53,4 +53,4 @@ The submission of this project is through canvas. Please turn in
 
 For more about neuroevolution mechanism checks out here: https://github.com/nnrg/opennero/wiki/NeuroEvolution.
 
-For more about RTNEAT information checks out here: http://nn.cs.utexas.edu/?stanley:ieeetec05. 
+For the paper that characterizes RTNEAT information checks out here: http://nn.cs.utexas.edu/?stanley:ieeetec05. 
