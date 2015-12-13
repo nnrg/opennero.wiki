@@ -45,7 +45,7 @@ The description for the codebase of Roomba Module is as follows:
   * agent_handler.py – contains data structure that formulate the state of agent, and initialization of agents. 
   * world_handler.py – contains a series of functions related to generation and placements of pellets.
   * world_configure.txt – contains user-specified information for the positions of pellets. Pellets of type “clusters” means a clustered Gaussian distribution.
-  * constants.py -- contains most of parameters that help set up the Roomba environment, i.e. cardinality of the room, size of the Roomba robots, the positions of furniture and chairs and so on. 
+  * constants.py – contains most of parameters that help set up the Roomba environment, i.e. cardinality of the room, size of the Roomba robots, the positions of furniture and chairs and so on. 
   * module.py – contains the Roomba environment setup, designed sensors for agents, and so on. Remember to modify this file if you want to add new type of agent or incorporate new type of sensors. 
   * RTNEATAgent.py – contains the implementation of real-time NEAT agent. 
   * RLAgent.py – contains the tiling tabular reinforcement learning agent.
