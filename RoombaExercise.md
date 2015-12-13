@@ -16,18 +16,7 @@ You will be required to invent a set of sensors that you believe helpful to impr
 
 The way to evaluate a given set of agents is through the number of pellets collected within a fixed period, say, one thousands episodes of neuro-evolution. You are supposed to monitor the number of pellets collected for agents of different settings, in order to find out the best ones. 
 
-# Code Repository #
-The description for the codebase of Roomba Module is as follows: 
 
-  * action_script.py – contains the fundamental movement commands for Roomba agents.
-  * agent_handler.py – contains data structure that formulate the state of agent, and initialization of agents. 
-  * world_handler.py – contains a series of functions related to generation and placements of pellets.
-  * world_configure.txt – contains user-specified information for the positions of pellets. Pellets of type “clusters” means a clustered Gaussian distribution.
-  * constants.py -- contains most of parameters that help set up the Roomba environment, i.e. cardinality of the room, size of the Roomba robots, the positions of furniture and chairs and so on. 
-  * module.py – contains the Roomba environment setup, designed sensors for agents, and so on. Remember to modify this file if you want to add new type of agent or incorporate new type of sensors. 
-  * RTNEATAgent.py – contains the implementation of real-time NEAT agent. 
-  * RLAgent.py – contains the tiling tabular reinforcement learning agent. (TODO)
-  * client.py – contains UI setting for client-side Roomba module. 
 
 # Greedy Agents #
 The default implementation in Roomba Module is an agent that takes greedy decision in each of its step. You can check with adding the default robots and see how it works. Although each individual agent looks efficient in collecting pellets on its own, this approach fails to peak the efficiency since it cannot consider global planning and communication with other agents. For this part, you just need to go over the code repository, to understand the structure of the Roomba environment, and learn how the greedy agents make its moves under such deterministic setting. 
@@ -50,9 +39,11 @@ Your submission of this project is through canvas. Please turn in
  * all files that are related to your development of particular agents. 
 
 # References #
+For more about Roomba Environment, please check out: 
+   https://github.com/nnrg/opennero/wiki/RoombaMod
 
-For more about neuroevolution mechanism checks out here: 
-https://github.com/nnrg/opennero/wiki/NeuroEvolution.
+For more about neuroevolution mechanism, please check out: 
+   https://github.com/nnrg/opennero/wiki/NeuroEvolution.
 
-For the paper that characterizes RTNEAT information checks out here: 
-http://nn.cs.utexas.edu/?stanley:ieeetec05. 
+For the paper that characterizes RTNEAT information, please check out: 
+   http://nn.cs.utexas.edu/?stanley:ieeetec05. 
