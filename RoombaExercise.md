@@ -41,16 +41,20 @@ RTNEATAgent.py provides another implementation that employ RTNEAT technique to e
 
 # Your Exploration #
 We do not expect you to collect all pellets within the room. But you are required to do experiments and respond to the following questions: 
-(1)	What kind of sensors, from the point of view of individual agents, will help to improve the Neuroevolution learning process? How significant it is? 
+  * What kind of sensors, from the point of view of individual agents, will help to improve the Neuroevolution learning process? How significant it is? 
 a.	Suggested sensors 
-(2)	What if one agent knows some status of other agents (e.g. positions, number of pellets have been collected, and so on)? Does this sort of communication between multiple agents improve the learning process? 
+  * What if one agent knows some status of other agents (e.g. positions, number of pellets have been collected, and so on)? Does this sort of communication between multiple agents improve the learning process? 
 a.	Suggested sensors
-The submission of this project is through canvas. Please turn in 
-(1)	a report that articulates your experiments you have done and explicit response to the above questions.
-(2)	all files that are related to your development of particular agents. 
+
+# Submissions #
+Your submission of this project is through canvas. Please turn in 
+ * a report that articulates your experiments you have done and explicit response to the above questions.
+ * all files that are related to your development of particular agents. 
 
 # References #
 
-For more about neuroevolution mechanism checks out here: https://github.com/nnrg/opennero/wiki/NeuroEvolution.
+For more about neuroevolution mechanism checks out here: 
+https://github.com/nnrg/opennero/wiki/NeuroEvolution.
 
-For the paper that characterizes RTNEAT information checks out here: http://nn.cs.utexas.edu/?stanley:ieeetec05. 
+For the paper that characterizes RTNEAT information checks out here: 
+http://nn.cs.utexas.edu/?stanley:ieeetec05. 
