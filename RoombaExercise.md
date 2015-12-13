@@ -21,13 +21,12 @@ The way to evaluate a given set of agents is through the number of pellets colle
 # Greedy Agents #
 The default implementation in Roomba Module is an agent that takes greedy decision in each of its step. You can check with adding the default robots and see how it works. Although each individual agent looks efficient in collecting pellets on its own, this approach fails to peak the efficiency since it cannot consider global planning and communication with other agents. For this part, you just need to go over the code repository, to understand the structure of the Roomba environment, and learn how the greedy agents make its moves under such deterministic setting. 
 
-# Neuroevolution
-Neuroevolution is a method for modifying neural network weights, topologies, or ensembles in order to learn a specific task. Evolutionary computation is used to search for network parameters that maximize a fitness function that measures performance in the task. Compared to other neural network learning methods, neuroevolution is highly general, allowing learning without explicit targets, with nondifferentiable activation functions, and with recurrent networks. It can also be combined with standard neural network learning to e.g. model biological adaptation. Neuroevolution can also be seen as a policy search method for reinforcement-learning problems, where it is well suited to continuous domains and to domains where the state is only partially observable. 
+# RTNEAT Agents
 
 RTNEATAgent.py provides another implementation that employ RTNEAT technique to evolve the neuros. This implementation only takes two sensors as its input, which might be a limit on its learning power. So your task in this section is to fully understand how the Neuroevolution mechanism works and then to design a set of sensors that would help speed up the learning process of Roomba agents. That is, to make the agents collect more pellets during a fixed period of time. 
 
 # Your Exploration #
-We do not expect you to collect all pellets within the room. But you are required to do experiments and respond to the following questions: 
+We do not expect you to develop agents that collect all pellets within the room. But you are required to do experiments and respond to the following questions: 
   * What kind of sensors, from the point of view of individual agents, will help to improve the Neuroevolution learning process? How significant it is? 
 a.	Suggested sensors 
   * What if one agent knows some status of other agents (e.g. positions, number of pellets have been collected, and so on)? Does this sort of communication between multiple agents improve the learning process? 
