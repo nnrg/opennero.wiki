@@ -68,6 +68,7 @@ ones can be built, by us, but also by the community at large. If you have questi
       * [Planning](PlanningExercise)
       * [NLP](NLPExercise)
       * [QLearning](QLearningExercise)
+      * [Neuroevolution](RoombaExercise)
       * [Maze Learner](MazeLearnerExercise)
       * [Advanced Maze](AdvancedMazeExercise)
       * [Nero Tournament](NeroTournamentExercise)
