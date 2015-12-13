@@ -1,7 +1,5 @@
 # Neuroevolution: Roomba #
 
-Roomba environment was a decentralized homogeneous neuroevolution-based multi-agent system. It is a multi-agent system because multiple agents need to cooperate to collect pellet on the floor. Every agent is required to make decision in terms of the outcome of its inherent neural network, upgraded by neuro-evolution techniques. It is “decentralized” because no extra central commander to schedule the moving plan of each individual agents and no agent possesses the authority to supervise other agents. It is “homogeneous” because every agent employs the same built-in settings. 
-
 In this assignment, we will be solving a multi-agent coordination problem. That is, given a fixed number of Roomba robots with no prior knowledge of pellets on the floor and chairs that might block the robots, how could these robots collect chips as many as possible? 
 
 # Sensors #
