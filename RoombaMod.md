@@ -38,6 +38,19 @@ Changing Blue cube distribution:<br>
 </li><li>"cluster" specify the kind of distribution that this Blue cube belong to. In the case of "cluster", this cube will be placed randomly but close to a certain point. If we have bunch of cubes with identical information, they will "cluster" together, thus the name. The other options for this field are "manual" and "random" (uniform randomization).<br>
 </li><li>The numbers that follow are other pieces of information used to generate the position of this Blue cube. Here, from left to right, we have the x and y coordinate of the cluster center, and about 1/3 of the x and y spread, respectively.</li></ul></li></ul>
 
+<h2> Code Repository </h2>
+The description for the codebase of Roomba Module is as follows: 
+
+  * action_script.py – contains the fundamental movement commands for Roomba agents.
+  * agent_handler.py – contains data structure that formulate the state of agent, and initialization of agents. 
+  * world_handler.py – contains a series of functions related to generation and placements of pellets.
+  * world_configure.txt – contains user-specified information for the positions of pellets. Pellets of type “clusters” means a clustered Gaussian distribution.
+  * constants.py -- contains most of parameters that help set up the Roomba environment, i.e. cardinality of the room, size of the Roomba robots, the positions of furniture and chairs and so on. 
+  * module.py – contains the Roomba environment setup, designed sensors for agents, and so on. Remember to modify this file if you want to add new type of agent or incorporate new type of sensors. 
+  * RTNEATAgent.py – contains the implementation of real-time NEAT agent. 
+  * RLAgent.py – contains the tiling tabular reinforcement learning agent.
+  * client.py – contains UI setting for client-side Roomba module. 
+
 <h2>Scripted Roomba</h2>
 
 In RoombaMod, one simple strategy is the greedy vacuum cleaner that detects and drives to the nearest piece of litter. In order to start this demonstration, first select the Roomba mod from the main menu and then <b>Switch to Script</b> and <b>Add Bots</b>.<br>
