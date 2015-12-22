@@ -16,6 +16,8 @@ You will be required to invent a set of sensors that you believe helpful to impr
 
 The way to evaluate a given set of agents is through the number of pellets collected within a fixed period, say, one thousands episodes of neuro-evolution. You are supposed to monitor the number of pellets collected for agents of different settings, in order to find out the best ones. 
 
+Please check out the Neuroevolution page to see how to measure the fitness of vacuum collecting agents under Roomba module. 
+
 
 
 # Greedy Agents #
