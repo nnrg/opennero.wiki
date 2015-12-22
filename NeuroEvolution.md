@@ -13,6 +13,7 @@ There are also built-in tools to monitor the fitness of currently evolving agent
 Every time you finish running a particular type of agents and click "exit" at the control panel of Roomba Module, the data (number of collected pellets v.s. episodes counts) will be recorded to Collected.[time].csv file. [time] is the system time when you click the "exit" button. 
 
 plot_crumbs.py is a utility script that takes the above csv file as its only argument and plots the number of collected crumbs with regards to the counts of episodes. The way to call this scripts is as follows:
+
     python plot_crumbs.py [csv_file]
 
 One example of the csv file and the plot is as follows: 
