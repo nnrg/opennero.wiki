@@ -5,3 +5,16 @@
 [Neuroevolution](http://nn.cs.utexas.edu/?miikkulainen:encyclopedia10-ne) is a method for modifying neural network weights, topologies, or ensembles in order to learn a specific task. Evolutionary computation is used to search for network parameters that maximize a fitness function that measures performance in the task. Compared to other neural network learning methods, neuroevolution is highly general, allowing learning without explicit targets, with nondifferentiable activation functions, and with recurrent networks. It can also be combined with standard neural network learning to e.g. model biological adaptation. Neuroevolution can also be seen as a policy search method for reinforcement-learning problems, where it is well suited to continuous domains and to domains where the state is only partially observable.
 
 In OpenNERO, neuroevolution is primarily demonstrated in the [NERO Game environment](NeroMod). The particular neuroevolution method is [rtNEAT](http://nn.cs.utexas.edu/?stanley:ieeetec05), i.e. an evolutionary algorithm that adapts the weights and the topologies of neural network controllers. With a little bit of work (left as an exercise), rtNEAT can be used to solve (instead of Q-learning) the [Maze Running task](MazeMod) as well as the [Roomba](RoombaMod) task, and perhaps even the [Towers of Hanoi](BlocksWorldMod) task.
+
+## Fitness in Roomba ##
+The way to evaluate the fitness of evolving agents is to examine how many pellets are collected at a given time. 
+There are also built-in tools to monitor the fitness of currently evolving agents. 
+
+Every time you finish running a particular type of agents and click "exit" at the control panel of Roomba Module, the data (number of collected pellets v.s. episodes counts) will be recorded to Collected.[time].csv file. [time] is the system time when you click the "exit" button. 
+
+plot_crumbs.py is a utility script that takes the above csv file as its only argument and plots the number of collected crumbs with regards to the counts of episodes. The way to call this scripts is as follows:
+    python plot_crumbs.py [csv_file]
+
+One example of the csv file and the plot is as follows: 
+
+    
