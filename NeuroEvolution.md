@@ -20,11 +20,12 @@ Every time you finish running a particular type of agents and click "exit" at th
     6, 187
     7, 224
 
-plot_crumbs.py is a utility script that takes the above csv file as its only argument and plots the number of collected crumbs with regards to the counts of episodes. The way to call this scripts is as follows:
+plot_crumbs.py is a utility script (under the root repository of OpenNero) that takes the above csv file as its only argument and plots the number of collected crumbs with regards to the counts of episodes. The way to call this scripts is as follows:
 
     python plot_crumbs.py [csv_file]
 
 One example of the plot is as follows: 
+
 
 ![neuroevolution_collected_plot.png](neuroevolution_collected_plot.png)
     
