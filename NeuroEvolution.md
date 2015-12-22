@@ -10,7 +10,13 @@ In OpenNERO, neuroevolution is primarily demonstrated in the [NERO Game environm
 The way to evaluate the fitness of evolving agents is to examine how many pellets are collected at a given time. 
 There are also built-in tools to monitor the fitness of currently evolving agents. 
 
-Every time you finish running a particular type of agents and click "exit" at the control panel of Roomba Module, the data (number of collected pellets v.s. episodes counts) will be recorded to Collected.[time].csv file. [time] is the system time when you click the "exit" button. 
+Every time you finish running a particular type of agents and click "exit" at the control panel of Roomba Module, the data (number of collected pellets v.s. episodes counts) will be recorded to Collected.[time].csv file. [time] is the system time when you click the "exit" button. The first column of the csv file is the episode count, and the second column is the number of pellets collected by all joined agents. For example, 
+
+    1, 15
+    2, 56
+    3, 78
+    4, 60
+    5, 102
 
 plot_crumbs.py is a utility script that takes the above csv file as its only argument and plots the number of collected crumbs with regards to the counts of episodes. The way to call this scripts is as follows:
 
