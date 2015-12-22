@@ -26,4 +26,5 @@ plot_crumbs.py is a utility script that takes the above csv file as its only arg
 
 One example of the plot is as follows: 
 
+![neuroevolution_collected_plot.png](neuroevolution_collected_plot.png)
     
