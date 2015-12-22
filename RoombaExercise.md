@@ -30,9 +30,8 @@ RTNEATAgent.py provides another implementation that employ RTNEAT technique to e
 # Your Exploration #
 We do not expect you to develop agents that collect all pellets within the room. But you are required to do experiments and respond to the following questions: 
   * What kind of sensors, from the point of view of individual agents, will help to improve the Neuroevolution learning process? How significant it is? 
-a.	Suggested sensors 
+
   * What if one agent knows some status of other agents (e.g. positions, number of pellets have been collected, and so on)? Does this sort of communication between multiple agents improve the learning process? 
-a.	Suggested sensors
 
 # Submissions #
 Your submission of this project is through canvas. Please turn in 
