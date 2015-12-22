@@ -6,6 +6,16 @@
 
 In OpenNERO, neuroevolution is primarily demonstrated in the [NERO Game environment](NeroMod). The particular neuroevolution method is [rtNEAT](http://nn.cs.utexas.edu/?stanley:ieeetec05), i.e. an evolutionary algorithm that adapts the weights and the topologies of neural network controllers. With a little bit of work (left as an exercise), rtNEAT can be used to solve (instead of Q-learning) the [Maze Running task](MazeMod) as well as the [Roomba](RoombaMod) task, and perhaps even the [Towers of Hanoi](BlocksWorldMod) task.
 
+## Running the Demo ##
+
+To run the demo, first:
+
+  1 Start OpenNERO
+  2 Start the Neuroevolution experiment
+  3 Select Agents you want to experiment with from the toggle button
+  4 Modify the number of agents you want to experiment with
+  5 Click on the "Add Robots" button to start the demo
+
 ## Fitness in Roomba ##
 The way to evaluate the fitness of evolving agents is to examine how many pellets are collected at a given time. 
 There are also built-in tools to monitor the fitness of currently evolving agents. 
