@@ -10,11 +10,11 @@ In OpenNERO, neuroevolution is primarily demonstrated in the [NERO Game environm
 
 To run the demo, first:
 
-  1 Start OpenNERO
-  2 Start the Neuroevolution experiment
-  3 Select Agents you want to experiment with from the toggle button
-  4 Modify the number of agents you want to experiment with
-  5 Click on the "Add Robots" button to start the demo
+    1 Start OpenNERO
+    2 Start the Neuroevolution experiment
+    3 Select Agents you want to experiment with from the toggle button
+    4 Modify the number of agents you want to experiment with
+    5 Click on the "Add Robots" button to start the demo
 
 ## Fitness in Roomba ##
 The way to evaluate the fitness of evolving agents is to examine how many pellets are collected at a given time. 
