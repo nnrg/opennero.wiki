@@ -17,6 +17,9 @@ To run the demo, first:
   5. Click on the "Add Robots" button to start the demo
   6. Click "Pause" and then "Exit" when you want to stop the evolution
 
+There are two built-in robots in Roomba: one is scripted greedy robot and the other is AI RTNeat robots.
+By choosing the scripted greedy robots, you will see that every robot goes to its nearest crumbs at each steps and it might get blocked by furnitures. With AI RTNeat robots, you will see remarkable learning progress of those agents but they still cannot collect all pellets. 
+
 ## Fitness in Roomba ##
 The way to evaluate the fitness of evolving agents is to examine how many pellets are collected at a given time. 
 There are also built-in tools to monitor the fitness of currently evolving agents. 
