@@ -4,27 +4,42 @@
 
 [Neuroevolution](http://nn.cs.utexas.edu/?miikkulainen:encyclopedia10-ne) is a method for modifying neural network weights, topologies, or ensembles in order to learn a specific task. Evolutionary computation is used to search for network parameters that maximize a fitness function that measures performance in the task. Compared to other neural network learning methods, neuroevolution is highly general, allowing learning without explicit targets, with nondifferentiable activation functions, and with recurrent networks. It can also be combined with standard neural network learning to e.g. model biological adaptation. Neuroevolution can also be seen as a policy search method for reinforcement-learning problems, where it is well suited to continuous domains and to domains where the state is only partially observable.
 
-In OpenNERO, neuroevolution is primarily demonstrated in the [NERO Game environment](NeroMod). The particular neuroevolution method is [rtNEAT](http://nn.cs.utexas.edu/?stanley:ieeetec05), i.e. an evolutionary algorithm that adapts the weights and the topologies of neural network controllers. With a little bit of work (left as an exercise), rtNEAT can be used to solve (instead of Q-learning) the [Maze Running task](MazeMod) as well as the [Roomba](RoombaMod) task, and perhaps even the [Towers of Hanoi](BlocksWorldMod) task.
+In OpenNERO, neuroevolution is demonstrated in the [Roomba environment](RoombaMod) and [NERO Game environment](NeroMod). The particular neuroevolution method is [rtNEAT](http://nn.cs.utexas.edu/?stanley:ieeetec05), i.e. an evolutionary algorithm that adapts the weights and the topologies of neural network controllers. With a little bit of work (left as an exercise), rtNEAT can also be used to solve (instead of Q-learning) the [Maze Running task](MazeMod), and perhaps even the [Towers of Hanoi](BlocksWorldMod) task.
 
-## Running the Demo ##
+## Running the Roomba Demo ##
 
 To run the demo, first:
 
   1. Start OpenNERO
   2. Start the Neuroevolution experiment
-  3. Select Agents you want to experiment with from the toggle button
-  4. Modify the number of agents you want to experiment with
-  5. Click on the "Add Robots" button to start the demo
-  6. Click "Pause" and then "Exit" when you want to stop the evolution
+  3. Select the type of bots you want to experiment with (Scripted or rtNEAT)
+  4. Set the number of agents you want
+  5. Click the "Add Robots" button to start the demo
+  6. Click "Pause" and then "Exit" when you want to stop the current bots
 
-There are two type of built-in robots in Roomba: one is the scripted "greedy" agents and the other is the AI "RTNeat" agents. You should try both of them before designing yours. 
-For the scripted greedy robots, every agent goes towards its nearest crumbs at each steps and thus it might get blocked by the furniture. The RTNeat agents use neuros with augmented topology as their internal representation of external environment and make decisions based on sophisticated inferences. With AI RTNeat robots, you are expected to see the horrible performance initially and then remarkable learning progress of those agents. However, even with long-lasting learning, agents with limited amount of environmental information (sensors) still cannot collect all pellets. 
+<h2>Scripted Bots</h2>
 
-## Fitness in Roomba ##
-The way to evaluate the fitness of evolving agents is to examine how many pellets are collected at a given time. 
-There are also built-in tools to monitor the fitness of currently evolving agents. 
+In this environment, one simple strategy is a greedy vacuum cleaner that detects and drives to the nearest piece of litter.  The scripted robots use a hand-coded implementation of this strategy.
 
-Every time you finish running a particular type of agents and click "exit" at the control panel of Roomba Module, the data (number of collected pellets v.s. episodes counts) will be recorded to Collected.[time].csv file. [time] is the system time when you click the "exit" button. The first column of the csv file is the episode count, and the second column is the number of pellets collected by all joined agents. One examplar csv file is as follows: 
+The bots have the following 4 sensors:
+
+  - X coordinate of its own position
+  - Y coordinate of its own position
+  - X coordinate of the closest crumb
+  - Y coordinate of the closest crumb
+
+<h2>AI Bots</h2>
+
+The second type of robots are the rtNEAT agents evolved by neuroevolution.  They have the following sensors:
+
+  - Angle of the closest crumb (between -180 and +180)
+  - Proportion of all room crumbs that in agent's detection radius (1/8 of the room's width)
+
+## Plotting Fitness ##
+
+Every time you finish running a particular type of agent and click "exit" at the control panel, the agent's fitness scores are saved in a csv file.   You can find the file in OperNERO's root directory under the name roomba-[date].[time].csv.  The first column in the csv file records the episode numbers, and the second column records the total number of crumbs collected by all running agents in that episode.
+
+An example csv file looks like this:
 
     1, 9
     2, 50
@@ -34,12 +49,10 @@ Every time you finish running a particular type of agents and click "exit" at th
     6, 187
     7, 224
 
-plot_crumbs.py is a utility script (under the root repository of OpenNero) that takes the above csv file as its only argument and plots the number of collected crumbs with regards to the counts of episodes. The way to call this scripts is as follows:
+There is also a utility script called plot_csv.py in OpenNERO's root directory which can plot your saved csv file.  The script expects the name of the csv file as its first argument.  Here is an example:
 
-    python plot_crumbs.py [csv_file]
+    python plot_csv.py roomba-2015-12-29.02-06-56.csv
 
-One example of the plot is as follows: 
+Below is an example plot generated by this script:
 
-
-![neuroevolution_collected_plot.png](neuroevolution_collected_plot.png)
-    
+[neuroevolution_collected_plot.png](neuroevolution_collected_plot.png)
