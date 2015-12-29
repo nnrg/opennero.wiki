@@ -33,4 +33,4 @@ The bots have the following 4 sensors:
 The second type of robots are the rtNEAT agents evolved by neuroevolution.  They have the following sensors:
 
   1. Angle of the closest crumb (between -180 and +180)
-  2. Proportion of all room crumbs that in agent's detection radius (1/8 of the room's width)
+  2. Fraction of all room crumbs that are in agent's detection radius (1/8 of the room's width)
