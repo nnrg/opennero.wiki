@@ -28,7 +28,7 @@ The bots have the following 4 sensors:
   3. X coordinate of the closest crumb
   4. Y coordinate of the closest crumb
 
-<h2>AI Bots</h2>
+<h2>rtNEAT Bots</h2>
 
 The second type of robots are the rtNEAT agents evolved by neuroevolution.  They have the following sensors:
 
