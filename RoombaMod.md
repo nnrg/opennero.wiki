@@ -1,10 +1,11 @@
-# Roomba Mod #
+# Roomba Environment #
 
 The Roomba environment is a virtual computer lab with crumbs distributed on the floor. The agents collect the crumbs and receive reward for doing so.
 
 <img src='OpenNERO-roomba.png' height='300' width='400></img'>
 
-Essentially, Roomba environment was a decentralized homogeneous neuroevolution-based multi-agent system. It is a multi-agent system because multiple agents need to cooperate to collect pellet on the floor. Every agent is required to make decision in terms of the outcome of its inherent neural network, upgraded by neuro-evolution techniques. It is “decentralized” because no extra central commander to schedule the moving plan of each individual agents and no agent possesses the authority to supervise other agents. It is “homogeneous” because every agent employs the same built-in settings.
+The Roomba environment demonstrates a decentralized homogeneous multi-agent system.  It is multi-agent since multiple Roomba agents need to cooperate to collect the crumbs on the floor.  It is decentralized since there is no central commander to schedule the moving plan of each individual agents and no agent possesses the authority to supervise other agents.  Each agent makes its decisions based on the outputs of its own neural network.  Finally, it is homogeneous because all agents use the same settings.
+
 <h2>Controls</h2>
 
 <ul><li><b>Esc</b> - exit the Maze and return to the Hub<br>
@@ -30,29 +31,10 @@ The control panel allows you to select the number of agents to run, as well as t
 <br>
 <h2>Some functionality provided by the scripting language</h2>
 Changing Blue cube distribution:<br>
-<ul><li><a href='http://code.google.com/p/opennero/source/browse/trunk/mods/Roomba/world_config.txt'>world_config.txt</a> <b>can</b> hold all information needed to distribute the Blue cubes. You can think of this file as a very rudimentary "map" or "scenario," as the term is used in strategy games.<br>
+<ul><li><a href='https://github.com/nnrg/opennero/blob/master/mods/Roomba/world_config.txt'>world_config.txt</a> <b>can</b> hold all information needed to distribute the Blue cubes. You can think of this file as a very rudimentary "map" or "scenario," as the term is used in strategy games.<br>
 <ul><li>The first few lines under Dimensions list the sizes of the room. However, these are only filler at the moment.<br>
 </li><li>Each line under "Pellets" hold information about one Blue cube. A typical line may look like this:<br>
 <code>1	cluster	86.8597775308	20.5101799601	7.31971084367	7.31971084367</code>
 </li><li>The first number ("1") is the amount of reward the robot gets for picking up this particular Blue cube<br>
 </li><li>"cluster" specify the kind of distribution that this Blue cube belong to. In the case of "cluster", this cube will be placed randomly but close to a certain point. If we have bunch of cubes with identical information, they will "cluster" together, thus the name. The other options for this field are "manual" and "random" (uniform randomization).<br>
 </li><li>The numbers that follow are other pieces of information used to generate the position of this Blue cube. Here, from left to right, we have the x and y coordinate of the cluster center, and about 1/3 of the x and y spread, respectively.</li></ul></li></ul>
-
-<h2> Code Repository </h2>
-The description for the codebase of Roomba Module is as follows: 
-
-  * action_script.py – contains the fundamental movement commands for Roomba agents.
-  * agent_handler.py – contains data structure that formulate the state of agent, and initialization of agents. 
-  * world_handler.py – contains a series of functions related to generation and placements of pellets.
-  * world_configure.txt – contains user-specified information for the positions of pellets. Pellets of type “clusters” means a clustered Gaussian distribution.
-  * constants.py – contains most of parameters that help set up the Roomba environment, i.e. cardinality of the room, size of the Roomba robots, the positions of furniture and chairs and so on. 
-  * module.py – contains the Roomba environment setup, designed sensors for agents, and so on. Remember to modify this file if you want to add new type of agent or incorporate new type of sensors. 
-  * RTNEATAgent.py – contains the implementation of real-time NEAT agent. 
-  * RLAgent.py – contains the tiling tabular reinforcement learning agent.
-  * client.py – contains UI setting for client-side Roomba module. 
-
-<h2>Scripted Roomba</h2>
-
-In RoombaMod, one simple strategy is the greedy vacuum cleaner that detects and drives to the nearest piece of litter. In order to start this demonstration, first select the Roomba mod from the main menu and then <b>Switch to Script</b> and <b>Add Bots</b>.<br>
-<br>
-There are a number of strategies that a student can use to write a script for the Roomba robot. These range from simple greedy solutions that always work to scripts that use some knowledge about e.g. the shape of the room or the distribution of the dirt in it. They of course also include learning methods such as RL or rtNEAT, but the difference is that those methods can <i>improve with experience</i>.
