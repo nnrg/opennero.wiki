@@ -23,17 +23,17 @@ In this environment, one simple strategy is a greedy vacuum cleaner that detects
 
 The bots have the following 4 sensors:
 
-  - X coordinate of its own position
-  - Y coordinate of its own position
-  - X coordinate of the closest crumb
-  - Y coordinate of the closest crumb
+  1. X coordinate of its own position
+  2. Y coordinate of its own position
+  3. X coordinate of the closest crumb
+  4. Y coordinate of the closest crumb
 
 <h2>AI Bots</h2>
 
 The second type of robots are the rtNEAT agents evolved by neuroevolution.  They have the following sensors:
 
-  - Angle of the closest crumb (between -180 and +180)
-  - Proportion of all room crumbs that in agent's detection radius (1/8 of the room's width)
+  1. Angle of the closest crumb (between -180 and +180)
+  2. Proportion of all room crumbs that in agent's detection radius (1/8 of the room's width)
 
 ## Plotting Fitness ##
 
