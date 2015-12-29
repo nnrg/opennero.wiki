@@ -1,49 +1,82 @@
-# Neuroevolution: Roomba #
+# Neuroevolution Exercise in Roomba Environment #
 
-In this assignment, we will be solving a multi-agent coordination problem. That is, given a fixed number of Roomba robots with no prior knowledge of pellets on the floor and chairs that might block the robots, how could these robots collect chips as many as possible? 
+In this assignment, we will be solving a multi-agent coordination problem. That is, given a fixed number of Roomba robots with no prior knowledge of crumbs on the floor and chairs that might block the robots, how could these robots collect as many crumbs as possible? 
 
-# Sensors #
-Four built-in sensors are provided for RTNEAT agents, for which you can check out in the module.py. They are with regard to each individual agent:
+# Part 1: Adding Sensors #
 
-    * X coordinate of its position
-    * Y coordinate of its position
-    * X coordinate of the closest pellet
-    * Y coordinate of the closest pellet
+Currently, the rtNEAT agents use only the following two sensors:
 
-You will be required to invent a set of sensors that you believe helpful to improving the agents’ performance. 
+  1. Angle of the closest crumb (between -180 and +180)
+  2. Fraction of all room crumbs that are in agent's detection radius (1/8 of the room's width)
 
-# Measurements #
+Add one or more new sensors to this set and run the evolution again.  Compare your results with the baseline implementation.  Below are some suggestions for new sensors:
 
-The way to evaluate a given set of agents is through the number of pellets collected within a fixed period, say, one thousands episodes of neuro-evolution. You are supposed to monitor the number of pellets collected for agents of different settings, in order to find out the best ones. 
+  1. Distance to the closest crumb
+  1. X coordinate of the robot's position
+  2. Y coordinate of the robot's position
 
-Please check out the Neuroevolution page to see how to measure the fitness of vacuum collecting agents under Roomba module. 
+# Part 2: Communication and Coordination #
 
+Start again with the two existing sensors.  This time, add sensors allowing Roombas to know where the other Roombas are at each time step.  You can also include sensors encoding the number of crumbs collected by the other Roombas.  Run evolution again and compare your results with the baseline implementation.
 
+## Plotting Fitness ##
 
-# Greedy Agents #
-The default implementation in Roomba Module is an agent that takes greedy decision in each of its step. You can check with adding the default robots and see how it works. Although each individual agent looks efficient in collecting pellets on its own, this approach fails to peak the efficiency since it cannot consider global planning and communication with other agents. For this part, you just need to go over the code repository, to understand the structure of the Roomba environment, and learn how the greedy agents make its moves under such deterministic setting. 
+Every time you finish running a particular type of agent and click "exit" at the control panel, the agent's fitness scores are saved in a csv file.   You can find the file in OperNERO's root directory under the name roomba-[date].[time].csv.  The first column in the csv file records the episode numbers, and the second column records the total number of crumbs collected by all running agents in that episode.
 
-# RTNEAT Agents
+An example csv file looks like this:
 
-RTNEATAgent.py provides another implementation that employ RTNEAT technique to evolve the neuros. This implementation only takes two sensors as its input, which might be a limit on its learning power. So your task in this section is to fully understand how the Neuroevolution mechanism works and then to design a set of sensors that would help speed up the learning process of Roomba agents. That is, to make the agents collect more pellets during a fixed period of time. 
+    1, 9
+    2, 50
+    3, 35
+    4, 40
+    5, 121
+    6, 187
+    7, 224
 
-# Your Exploration #
-We do not expect you to develop agents that collect all pellets within the room. But you are required to do experiments and respond to the following questions: 
-  * What kind of sensors, from the point of view of individual agents, will help to improve the Neuroevolution learning process? How significant it is? 
+There is also a utility script called plot_csv.py in OpenNERO's root directory which can plot your saved csv file.  The script expects the name of the csv file as its first argument.  Here is an example:
 
-  * What if one agent knows some status of other agents (e.g. positions, number of pellets have been collected, and so on)? Does this sort of communication between multiple agents improve the learning process? 
+    python plot_csv.py roomba-2015-12-29.02-06-56.csv
 
-# Submissions #
-Your submission of this project is through canvas. Please turn in 
- * a report that articulates your experiments you have done and explicit response to the above questions.
- * all files that are related to your development of particular agents. 
+Below is an example plot generated by this script:
+
+![neuroevolution_plot.png](neuroevolution_plot.png)
+
+# Your Report #
+
+We do not expect you to develop agents that collect all the crumbs within the room. You are required to do the experiments and respond to the following questions:
+
+  * What kind of sensors, from the point of view of individual agents, did you add?  How did it affect the learning process?
+
+  * What happens when you give an agent some information on other agents (e.g. positions, number of crumbs collected, etc)?  Does this type of communication between multiple agents improve the learning process? 
+
+<h2> Module Files </h2>
+
+The description for the codebase of Roomba Module is as follows: 
+
+  * action_script.py – contains the fundamental movement commands for Roomba agents.
+  * agent_handler.py – contains data structure that formulate the state of agent, and initialization of agents. 
+  * world_handler.py – contains a series of functions related to generation and placements of pellets.
+  * world_configure.txt – contains user-specified information for the positions of pellets. Pellets of type “clusters” means a clustered Gaussian distribution.
+  * constants.py – contains most of parameters that help set up the Roomba environment, i.e. cardinality of the room, size of the Roomba robots, the positions of furniture and chairs and so on. 
+  * module.py – contains the Roomba environment setup, designed sensors for agents, and so on. Remember to modify this file if you want to add new type of agent or incorporate new type of sensors. 
+  * RTNEATAgent.py – contains the implementation of real-time NEAT agent. 
+  * RLAgent.py – contains the tiling tabular reinforcement learning agent.
+  * client.py – contains UI setting for client-side Roomba module. 
 
 # References #
+
 For more about Roomba Environment, please check out: 
    https://github.com/nnrg/opennero/wiki/RoombaMod
 
 For more about neuroevolution mechanism, please check out: 
    https://github.com/nnrg/opennero/wiki/NeuroEvolution.
 
-For the paper that characterizes RTNEAT information, please check out: 
-   http://nn.cs.utexas.edu/?stanley:ieeetec05. 
+For the paper that characterizes rtNEAT information, please check out: 
+   http://nn.cs.utexas.edu/?stanley:ieeetec05.
+
+## Debugging ##
+
+If you run into any bugs in your program, you can find the error log file for OpenNERO at one of the following locations:
+
+  * **Linux or Mac:** `~/.opennero/nero_log.txt`
+  * **Windows:** `"AppData\Local\OpenNERO\nero_log.txt"` or `"Local Settings\Application Data\OpenNERO\nero_log.txt"` depending on the version of Windows you have.
