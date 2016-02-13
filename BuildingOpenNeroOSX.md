@@ -9,7 +9,7 @@
 
 ## Dependencies ##
 If you use [Homebrew](http://brew.sh/), you can install dependencies with the following formulae
-  * boost-python
+  * boost-python (1.58.0)
   * wxpython
   * cmake
   * maven
