@@ -80,7 +80,7 @@ ones can be built, by us, but also by the community at large. If you have questi
 
 ## Contributors ##
 
-Many people have contributed to OpenNERO, including [Igor V. Karpov](http://www.cs.utexas.edu/~ikarpov/), [John B. Sheblak](http://www.jbsheblak.com/), Adam Dziuk, Minh Phan, Dan Lessin, Wes Tansey, Jimmy Lin, Reza Mahjourian, Risto Miikkulainen, members of the [Neural Networks Research Group](http://nn.cs.utexas.edu/) at [UT Austin](http://www.utexas.edu/), students and alumni of the Computational Intelligence and Game Design stream of the [Freshman Research Initiative](http://fri.cns.utexas.edu/) at [UT Austin](http://www.utexas.edu/).
+Many people have contributed to OpenNERO, including [Igor V. Karpov](http://www.cs.utexas.edu/~ikarpov/), [John B. Sheblak](http://www.jbsheblak.com/), Adam Dziuk, Minh Phan, Dan Lessin, Wes Tansey, Jimmy Lin, Reza Mahjourian, Jacob Robertson, Risto Miikkulainen, members of the [Neural Networks Research Group](http://nn.cs.utexas.edu/) at [UT Austin](http://www.utexas.edu/), students and alumni of the Computational Intelligence and Game Design stream of the [Freshman Research Initiative](http://fri.cns.utexas.edu/) at [UT Austin](http://www.utexas.edu/).
 
 
 ---
